@@ -39,11 +39,9 @@ Feature: Are products added to the basket
     When I search and add a product to the basket 
     Then I see the basket content updated
  ```
+The following is a screenshot of the automation test steps used for the Sainsbury's groceries site.
 
-
-
-![YouTube video of my Sainsbury's test](https://github.com/kamraansyed/sainsburys-test/blob/master/Sainsbury's%20YouTube.jpg)
-
-[Sainsburys automation test using Java Selenium and Cucumber](https://youtu.be/z3GwQx4knS0)y's test](https://github.com/kamraansyed/sainsburys-test/blob/master/Sainsbury's%20YouTube.jpg)
+![Screenshot of my Sainsbury's test YouTube video](https://github.com/kamraansyed/sainsburys-test/blob/master/End%20screen%20shot.PNG)
 
 [Sainsburys automation test using Java Selenium and Cucumber](https://youtu.be/z3GwQx4knS0)
+
